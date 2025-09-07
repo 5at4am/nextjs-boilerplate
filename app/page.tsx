@@ -1,8 +1,14 @@
+import Hello from "./components/hello";
 
 export default function Home() {
+  console.log("this is server");
+
   return (
-    <div>
-      <h1 className="text--color-primary">hello world</h1>
-    </div> 
+    <>
+      <div>
+        <Hello />
+        <h1 className="text-secondary">hello world</h1>
+      </div>
+    </>
   );
 }
